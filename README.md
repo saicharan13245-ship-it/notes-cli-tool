@@ -7,7 +7,7 @@ A lightweight command-line note-taking app built with Python and Click, storing 
 Requires Python 3.10+ and [Poetry](https://python-poetry.org/).
 
 ```bash
-git clone [https://github.com/saicharan13245-ship-it/notes-cli-tool.git](https://github.com/saicharan13245-ship-it/notes-cli-tool.git)
+git clone https://github.com/saicharan13245-ship-it/notes-cli-tool.git
 cd notes-cli-tool
 poetry install
 ```
