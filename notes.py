@@ -6,7 +6,7 @@ import crud
 @click.group()
 @click.argument("filename")
 def cli(filename):
-    config.NOTES_FILE = os.path.join(os.getcwd(), filename)
+    config.notes_file = os.path.join(os.getcwd(), filename)
 
 @cli.command()
 @click.argument("title")
