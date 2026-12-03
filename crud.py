@@ -8,7 +8,7 @@ def create_note(title, content, tags):
     
     notes[title] = {
         "content": content or "",
-        "tags": tags.split(",") if tags else []
+        "tags": [t.strip() for t in tags.split(",") if t.strip()] if tags else []
     }
     
     save_notes(notes)
@@ -27,7 +27,7 @@ def update_note(title, content, tags):
     if content:
         notes[title]["content"] = content
     if tags:
-        notes[title]["tags"] = tags.split(",")
+        notes[title]["tags"] = [t.strip() for t in tags.split(",") if t.strip()]
         
     save_notes(notes)
     return True, f"Updated note: '{title}'"
